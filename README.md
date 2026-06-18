@@ -17,6 +17,7 @@ Top & Least Selling Products
 Revenue Classification (High, Medium, Low)
 Ranking Orders by Revenue
 Data Visualization using Matplotlib
+
 **🛠 Technologies Used**
 Python
 Pandas
@@ -25,6 +26,7 @@ Matplotlib
 Bar Chart: Product vs Revenue
 Pie Chart: Revenue Distribution by Product
 Pie Chart: Revenue Distribution by City
+
 **📌 Key Insights Generated**
 Total Revenue
 Average Revenue per Order
@@ -33,9 +35,9 @@ Top 3 Revenue Generating Cities
 Top 3 Revenue-Generating Products
 Percentage Contribution of Each City
 Revenue Category Distribution
+
 **🎯 Learning Outcomes**
 This project helped me strengthen my understanding of:
-
 Data Cleaning
 Exploratory Data Analysis (EDA)
 GroupBy Operations
